@@ -24,7 +24,7 @@ can0  100   [6]  C8 2B 0A 02 7C 3A
   do the calculation by hand, but I didn't feel like that and asked Google instead and it gave me December 28, 2024. Which is
   the date I'm writing this.
 
-So, the Calenta Ace sends out the date and time as its set on the device. Slightly more useful than the counter I found earlier,
+So, the Calenta Ace sends out the date and time as it is set on the device. Slightly more useful than the counter I found earlier,
 but still not the information I was looking for. I am pulling this information, though. If anything, it will allow me to see if
 the clock on the boiler is still OK.
 

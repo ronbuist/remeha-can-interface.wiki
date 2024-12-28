@@ -35,13 +35,13 @@ The JSON file is only rewritten when a relevant CAN ID was received. The other C
 
 ```yaml
 {
-    "datetime": "2024-12-28 19:46:22",
+    "datetime": "2024-12-28 19:58:32",
     "statusid": "3",
     "statusdescription": "heat active",
-    "flowtemperature": 46.3,
-    "setpoint": 80,
-    "power": 0,
-    "pressure": 1.7
+    "flowtemperature": 46.4,
+    "setpoint": 51,
+    "power": 62,
+    "pressure": 1.6
 }
 ```
 

@@ -1,4 +1,9 @@
 
+# Disclaimer
+First of all: a huge disclaimer! Nothing described here is in any way approved or endorsed by Remeha. Connecting anything to the boiler could have unexpected results. I have not encountered any issues, but there is no public documentation by Remeha that states that what is described here, is possible and can be done without any consequences.
+
+_**All the findings described here are my interpretations and are the result of reverse engineering of the data. The scripts and documentation on this site come with ABSOLUTELY NO WARRANTY!**_
+
 # Documentation
 
 1. [Hardware](01-%E2%80%90-Hardware/). Description of the hardware I'm using.

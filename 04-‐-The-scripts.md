@@ -27,7 +27,7 @@ The script does a bit of logging, but the crontab entry will redirect this to `/
 
 ## remeha.sh
 
-The script `remeha.sh` will loop through the loglines produced by `candump`, storing information whenever a line with a relevant CAN ID is received. To see how I've come up with the CAN ID's to use and what they mean, see the [[Analysis|03-%E2%80%90-Analysis]] Wiki page.
+The script `remeha.sh` will loop through the loglines produced by `candump`, storing information whenever a line with a relevant CAN ID is received. To see how I've come up with the CAN ID's to use and what they mean, see the [Analysis](03-%E2%80%90-Analysis/) Wiki page.
 
 I've created the hex2int function to convert the hexadecimal values to decimal. This also reverses the order of the bytes (converting from little endian)
 

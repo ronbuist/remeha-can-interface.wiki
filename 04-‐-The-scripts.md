@@ -31,4 +31,17 @@ The script `remeha.sh` will loop through the loglines produced by `candump`, sto
 
 I've created the hex2int function to convert the hexadecimal values to decimal. This also reverses the order of the bytes (converting from little endian).
 
-The JSON file is only rewritten when a relevant CAN ID was received. The other CAN IDs are ignored.
+The JSON file is only rewritten when a relevant CAN ID was received. The other CAN IDs are ignored. The contents of the JSON:
+
+```yaml
+{
+    "datetime": "2024-12-28 19:46:22",
+    "statusid": "3",
+    "statusdescription": "heat active",
+    "flowtemperature": 46.3,
+    "setpoint": 80,
+    "power": 0,
+    "pressure": 1.7
+}
+```
+

@@ -55,5 +55,28 @@ You can now add the individual sensors to your dashboards in any way you would l
 <img width="417" alt="image" src="https://github.com/user-attachments/assets/70dba7b0-1335-43c1-aece-207b13ca3190" />
 
 ## Automation for sending low pressure warning
+Now that we have a sensor for the boiler pressure, we can use it to send a message when the pressure is too low. I have chosen to check daily, which will lead to the message being sent once a day until the boiler is repressurised. Add the following to your Home Assistant automations:
+
+```yaml
+alias: Boiler Pressure Warning
+description: Send daily warning message if boiler pressure is getting too low.
+triggers:
+  - trigger: time
+    at: "19:00:00"
+conditions:
+  - condition: numeric_state
+    entity_id: sensor.remeha_pressure
+    below: 0.8
+actions:
+  - action: notify.mobile_app_iphone_van_ron
+    metadata: {}
+    data:
+      title: Boiler pressure too low
+      message: >-
+        The pressure in the Remeha boiler is currently {{
+        states('sensor.remeha_pressure') }} bar. This is too low. Please
+        repressurise!
+mode: single
+```
 
 ## Splitting gas consumption between hot water and central heating
